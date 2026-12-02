@@ -25,4 +25,5 @@ def test_values(np, PCA, KNeighborsClassifier, make_pipeline, train_faces, train
     for k in [1, 5, 10]:
         expected = reference(PCA, KNeighborsClassifier, make_pipeline, *data, k)
         result = recognition_accuracy(k)
+        assert result is not None, "recognition_accuracy should return the accuracy."
         assert np.isclose(result, expected, atol=0.03), f"recognition_accuracy({k}) returned {result:.3f}, expected {expected:.3f}. Fit on the training faces with k components and score on the held-out faces."
