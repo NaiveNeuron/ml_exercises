@@ -2,7 +2,7 @@ from otter.test_files import test_case
 
 OK_FORMAT = False
 
-name = "q5_eigenfaces"
+name = "q6_eigenfaces"
 points = 1
 
 
